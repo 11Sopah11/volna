@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.m4a binary
+# Preserve the exact bytes verified by vendor.sh.
+windows/vendor/* -text
+windows/vendor/README.md text eol=lf
+windows/ThirdPartyNotices.txt -text
