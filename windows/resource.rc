@@ -1,0 +1,31 @@
+#include <windows.h>
+1 ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+1 VERSIONINFO
+FILEVERSION 2,3,1,0
+PRODUCTVERSION 2,3,1,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 1
+FILESUBTYPE 0
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "Volna Music Player"
+   VALUE "FileVersion", "2.3.1.0"
+   VALUE "InternalName", "VolnaPlayer"
+   VALUE "OriginalFilename", "VolnaPlayer.exe"
+   VALUE "ProductName", "Volna Player"
+   VALUE "ProductVersion", "2.3.1"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+
+2 RCDATA "ThirdPartyNotices.txt"
